@@ -1,0 +1,1 @@
+This section describes three different granularity note-taking methods and how to use Better Notes with other note-taking software.<br />Use cases are only for reference in thinking and operation steps, and can be adjusted according to their actual needs and usage habits.
